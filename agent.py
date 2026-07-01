@@ -144,3 +144,7 @@ Steps:
 
 
 print(result)
+
+agent.push_to_hub(
+    "music-recommendation-agent"
+)
